@@ -1,6 +1,6 @@
 {
   "name": "satteri-mathml",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Sätteri plugin that renders LaTeX math to native MathML via math-core",
   "keywords": [
     "satteri",
